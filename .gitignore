@@ -1,0 +1,4 @@
+.DS_Store
+# Installed copies, if someone installs skills into this repo while testing
+.claude/skills/
+.agents/skills/
