@@ -12,12 +12,11 @@ Updated: 2026-12-14
   private registry whose address comes from the project's configuration.
 - `make test` passes, and the `skills` CLI discovers every skill.
 - The repository is in git, and `main` is on GitHub at
-  `Rohanb2202/coding-essentials-toolkit`, which is public.
+  `Rohanb2202/coding-essentials-toolkit`, which is public, under the MIT
+  license.
 
 ## TODO
 
-- Choose a license for the repository. Without one, the public repository
-  gives others no clear right to use or change the skills.
 - Write `docs/vision.md` with `vision`. It needs the owner's answers: who uses
   the toolkit, what they use today, the constraints, and the success and exit
   criteria.

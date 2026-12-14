@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-14: license: MIT
+
+**What:** The repository has an MIT `LICENSE` file, and the README names it.
+`docs/status.md` drops the license item from its TODO list.
+
+**Why:** The owner chose MIT. Without a license, the public repository gave
+others no right to use or change the skills.
+
+**Rejected:** *Apache 2.0*: the owner asked for MIT, which matches the license
+of `plain-english`.
+
+**Went well:** `plain-english` keeps its own MIT license file, so both licenses
+agree.
+
+**Did not go well:** The first push went out without a license.
+
+**Verified:** `make test` passes with 28 skills.
+
 ## 2026-12-14: reusable-module: who counts as a user, and when to skip the registry
 
 **What:** Check 3 of the reuse gate now says what a user is: code that will

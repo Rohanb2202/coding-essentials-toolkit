@@ -145,3 +145,7 @@ are in `docs/org-expectations.md`.
   public equivalents.
 - `plain-english` is a fork of `simple-english` from `aminblg/simpleenglish`,
   under the MIT license. Its license file is in its folder.
+
+## License
+
+MIT. See `LICENSE`.
